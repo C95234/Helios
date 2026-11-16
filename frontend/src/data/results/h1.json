@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-09",
+  "refreshedAt": "2026-11-16",
   "phenomena": [
     {
       "label": "Mouvement social 2018 (« gilets jaunes »)",
@@ -21,7 +21,7 @@
     },
     {
       "label": "Climat social recent (fenetre glissante la plus recente)",
-      "nOffSig": 5,
+      "nOffSig": 4,
       "nOff": 39,
       "nSocSig": 2,
       "nSoc": 3,
