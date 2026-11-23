@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-16",
+  "refreshedAt": "2026-11-23",
   "result": {
     "periodStart": "2000-01-01",
     "periodEnd": "2026-04-01",
@@ -415,15 +415,15 @@
       {
         "key": "creations",
         "label": "Créations d'entreprises (cumul 12 mois)",
-        "nPeriods": 166,
+        "nPeriods": 167,
         "periodStart": "2012-12-01",
-        "periodEnd": "2026-09-01",
-        "realTau": 0.032,
-        "realP": 0.4093,
+        "periodEnd": "2026-10-01",
+        "realTau": 0.023,
+        "realP": 0.4441,
         "realSig": false,
         "realBorderline": false,
-        "gridTau": 0.182,
-        "gridP": 0.0722,
+        "gridTau": 0.176,
+        "gridP": 0.0842,
         "gridSig": false,
         "gridBorderline": false,
         "outcome": "neutral"

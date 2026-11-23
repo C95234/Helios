@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-16",
+  "refreshedAt": "2026-11-23",
   "phenomena": [
     {
       "label": "Mouvement social 2018 (« gilets jaunes »)",
@@ -12,7 +12,7 @@
     },
     {
       "label": "Tension sanitaire 2020 (premier confinement)",
-      "nOffSig": 11,
+      "nOffSig": 12,
       "nOff": 38,
       "nSocSig": 0,
       "nSoc": 3,
@@ -32,10 +32,10 @@
       "label": "Attentats du 13 novembre 2015",
       "nOffSig": 1,
       "nOff": 38,
-      "nSocSig": 3,
+      "nSocSig": 1,
       "nSoc": 3,
-      "decalageJours": 1,
-      "outcome": "favorable"
+      "decalageJours": -8,
+      "outcome": "against"
     },
     {
       "label": "Mouvement social contre la réforme des retraites 2023",
@@ -48,7 +48,7 @@
     },
     {
       "label": "Attentat de Nice, juillet 2016",
-      "nOffSig": 2,
+      "nOffSig": 3,
       "nOff": 38,
       "nSocSig": 0,
       "nSoc": 3,
@@ -57,8 +57,8 @@
     }
   ],
   "summary": {
-    "favorable": 2,
-    "against": 4,
+    "favorable": 1,
+    "against": 5,
     "neutral": 0,
     "nPhenomena": 6
   }
