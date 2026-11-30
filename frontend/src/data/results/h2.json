@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-23",
+  "refreshedAt": "2026-11-30",
   "result": {
     "periodStart": "2000-01-01",
     "periodEnd": "2026-04-01",
@@ -399,15 +399,15 @@
       {
         "key": "construction",
         "label": "Logements autorisés (cumul 12 mois)",
-        "nPeriods": 310,
+        "nPeriods": 311,
         "periodStart": "2000-12-01",
-        "periodEnd": "2026-09-01",
-        "realTau": 0.032,
-        "realP": 0.4009,
+        "periodEnd": "2026-10-01",
+        "realTau": 0.024,
+        "realP": 0.4271,
         "realSig": false,
         "realBorderline": false,
-        "gridTau": 0.107,
-        "gridP": 0.1554,
+        "gridTau": 0.105,
+        "gridP": 0.163,
         "gridSig": false,
         "gridBorderline": false,
         "outcome": "neutral"

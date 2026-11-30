@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-11-23",
+  "refreshedAt": "2026-11-30",
   "phenomena": [
     {
       "label": "Mouvement social 2018 (« gilets jaunes »)",
@@ -17,7 +17,7 @@
     },
     {
       "label": "Climat social recent (fenetre glissante la plus recente)",
-      "tau": 0.149,
+      "tau": 0.147,
       "moran": 0.312,
       "pJoint": 0.372,
       "sig": false
@@ -26,7 +26,7 @@
       "label": "Mouvement social contre la réforme des retraites 2023",
       "tau": 0.733,
       "moran": 0.366,
-      "pJoint": 0.091,
+      "pJoint": 0.081,
       "sig": false
     }
   ],
